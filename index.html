@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate | Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>📚 StudyMate</h2>
+
+        <nav>
+            <a href="#dashboard">🏠 Dashboard</a>
+            <a href="#tasks">✅ My Tasks</a>
+            <a href="#notes">📝 Notes</a>
+            <a href="#timetable">📅 Timetable</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <h2>My Dashboard</h2>
+
+            <button id="themeToggle" class="theme-toggle">
+                🌙 Dark Mode
+            </button>
+        </header>
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome-card" id="dashboard">
+            <h1>Welcome to StudyMate! 👋</h1>
+            <p>Organize your studies, manage your tasks and achieve your goals.</p>
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>🔥 Study Streak</h3>
+                <p id="studyStreak">0 days</p>
+            </div>
+
+        </section>
+
+        <!-- PROGRESS -->
+        <section class="progress-section">
+            <h3>My Study Progress</h3>
+
+            <p id="progressPercent">0%</p>
+
+            <div class="progress-container">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+        </section>
+
+        <!-- TASK MANAGER -->
+        <section class="task-section" id="tasks">
+            <h2>✅ My Tasks</h2>
+
+            <div class="task-input">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter a new task..."
+                >
+
+                <button id="addTaskBtn">Add Task</button>
+            </div>
+
+            <ul id="taskList"></ul>
+        </section>
+
+        <!-- NOTES -->
+        <section class="notes-section" id="notes">
+            <h2>📝 My Notes</h2>
+
+            <textarea
+                id="notesInput"
+                placeholder="Write your study notes here..."
+                rows="6"
+            ></textarea>
+        </section>
+
+        <!-- WEEKLY TIMETABLE -->
+        <section class="timetable-section" id="timetable">
+            <h2>📅 Weekly Study Timetable</h2>
+
+            <p>Plan your study sessions and stay organized!</p>
+
+            <div class="timetable-form">
+
+                <input
+                    type="text"
+                    id="subjectInput"
+                    placeholder="Enter subject name"
+                >
+
+                <select id="dayInput">
+                    <option value="">Choose a day</option>
+                    <option>Monday</option>
+                    <option>Tuesday</option>
+                    <option>Wednesday</option>
+                    <option>Thursday</option>
+                    <option>Friday</option>
+                    <option>Saturday</option>
+                    <option>Sunday</option>
+                </select>
+
+                <input
+                    type="time"
+                    id="timeInput"
+                >
+
+                <button id="addScheduleBtn">
+                    Add Schedule
+                </button>
+
+            </div>
+
+            <div id="timetableList"></div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>Made with 💜 | StudyMate © 2026</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
